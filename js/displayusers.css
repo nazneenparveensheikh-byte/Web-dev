@@ -1,0 +1,47 @@
+    .card{
+        border: 1px solid red;
+        width: 250px;
+        height: 350px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0, 0, 0.15);
+        background: white;
+       
+
+    }
+    #display {
+    padding: 25px;    
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+    .card p{
+        margin: 5px;
+        font-size: larger;
+        color: green;
+
+    }
+    .card img{
+        align-items: center;
+    }
+     .search-box {
+        display: flex;
+        gap: 10px;
+        width: 350px;
+    }
+
+    input {
+        padding: 10px;
+        flex: 1;
+        border: 1px solid gray;
+        border-radius: 5px;
+    }
+
+    button {
+        padding: 10px 20px;
+        background: blue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
